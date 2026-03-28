@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|c:\\users\\sofia\\downloads\\kpl\\modul4_103022400084\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|c:\\users\\sofia\\downloads\\kpl\\modul4_103022400084\\mesinkopi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|solutionrelative:mesinkopi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|c:\\users\\sofia\\downloads\\kpl\\modul4_103022400084\\kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|solutionrelative:kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|c:\\users\\sofia\\downloads\\kpl\\modul4_103022400084\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,12 +40,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "MesinKopi.cs",
+              "DocumentMoniker": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\MesinKopi.cs",
+              "RelativeDocumentMoniker": "MesinKopi.cs",
+              "ToolTip": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\MesinKopi.cs",
+              "RelativeToolTip": "MesinKopi.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T07:11:16.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T06:50:30.097Z",
               "EditorCaption": ""
