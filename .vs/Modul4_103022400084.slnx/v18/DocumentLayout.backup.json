@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6B6E4FE6-AE65-4B57-B9C5-250583B41570}|Modul4_103022400084.csproj|c:\\users\\sofia\\downloads\\kpl\\modul4_103022400084\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B6E4FE6-AE65-4B57-B9C5-250583B41570}|Modul4_103022400084.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|c:\\users\\sofia\\downloads\\kpl\\modul4_103022400084\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|c:\\users\\sofia\\downloads\\kpl\\modul4_103022400084\\kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEBA7804-FCEF-9DF3-5A53-113CF61D7482}|Modul4_103022400084.csproj|solutionrelative:kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KodePaket.cs",
+              "DocumentMoniker": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\KodePaket.cs",
+              "RelativeDocumentMoniker": "KodePaket.cs",
+              "ToolTip": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\KodePaket.cs",
+              "RelativeToolTip": "KodePaket.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T06:55:38.423Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +41,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Sofia\\Downloads\\KPL\\Modul4_103022400084\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T06:50:30.097Z",
               "EditorCaption": ""
